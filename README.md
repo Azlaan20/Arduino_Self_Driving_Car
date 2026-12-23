@@ -3,8 +3,6 @@
 Arduino firmware for a two-motor robot that follows a black line with five infrared sensors and handles junctions.
 Built at NUST College of E&ME (2023) with Laiba Jabbar and Muneeb Arshad.
 
-<p align="center"><img src="Line_Follower_Robot.jpeg" width="420" alt="The line-following robot"></p>
-
 ## How it works
 
 Five IR sensors (two left, centre, two right) are read every loop and mapped to a state; each state sets the PWM duty of the two motors through the motor driver.
