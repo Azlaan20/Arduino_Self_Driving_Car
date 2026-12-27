@@ -32,4 +32,4 @@ Github Code/Right_Track_Code/Right_Track_Code.ino   version for the right track
 
 Upload either sketch with the Arduino IDE. Pin assignments and speed constants are defined at the top of each file.
 
-Videos: [run 1](https://drive.google.com/file/d/1BPXRYELUGtH_GQTzzr0tvO17oCWnSMQg/view?usp=drive_link), [run 2](https://drive.google.com/file/d/13R8XBh_klcHmjOmpBSWSZFirvJJmW4wl/view?usp=drive_link)
+Two videos of the robot on the track exist and can be shown on request.
