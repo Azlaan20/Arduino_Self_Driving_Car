@@ -5,6 +5,10 @@ Built at NUST College of E&ME (2023) with Laiba Jabbar and Muneeb Arshad.
 
 > **New in 2026:** [line-follower-firmware](https://github.com/Azlaan20/line-follower-firmware) is a new program for this robot by Azlaan Ranjha, developed with AI-assisted programming tools, with a simulator, tests and a [browser demo](https://azlaan20.github.io/line-follower-firmware/). This repository stays as it was in 2023.
 
+![Three positions of the robot on a line and the wheel speeds that follow](docs/diagram.webp)
+
+*Drawing of the steering, no photo of the robot.*
+
 ## How it works
 
 Five IR sensors (two left, centre, two right) are read every loop and mapped to a state; each state sets the PWM duty of the two motors through the motor driver.
@@ -33,3 +37,7 @@ Github Code/Right_Track_Code/Right_Track_Code.ino   version for the right track
 Upload either sketch with the Arduino IDE. Pin assignments and speed constants are defined at the top of each file.
 
 Two videos of the robot on the track exist and can be shown on request.
+
+## Licence
+
+No licence has been chosen, because the coursework has three authors. Please ask before reusing the code.
