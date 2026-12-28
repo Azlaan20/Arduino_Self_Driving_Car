@@ -23,6 +23,11 @@ Five IR sensors (two left, centre, two right) are read every loop and mapped to 
 Counters for double and triple line crossings let the robot keep its place on tracks with parallel lines.
 The two sketches use the same controller, tuned for the left and the right track of the course.
 
+## Limits
+
+- The route and the waiting times are fixed in the code, one sketch per track.
+- The program has no stop: if the line ends, the robot drives on. The new firmware from 2026 changes both.
+
 ## Hardware
 
 Arduino board, dual motor driver (H-bridge), two TT gear motors, five infrared sensors.
