@@ -3,7 +3,7 @@
 Arduino firmware for a two-motor robot that follows a black line with five infrared sensors and handles junctions.
 Built at NUST College of E&ME (2023) with Laiba Jabbar and Muneeb Arshad.
 
-> **New in 2026:** [line-follower-firmware](https://github.com/Azlaan20/line-follower-firmware) is a new program for this robot by Azlaan Ranjha, developed with AI-assisted programming tools, with a simulator, tests and a [browser demo](https://azlaan20.github.io/line-follower-firmware/). This repository stays as it was in 2023.
+> **New in 2026:** [line-follower-firmware](https://github.com/Azlaan20/line-follower-firmware) is a new program for this robot with a simulator, tests and a [browser demo](https://azlaan20.github.io/line-follower-firmware/). This repository stays as it was in 2023.
 
 ![Three positions of the robot on a line and the wheel speeds that follow](docs/diagram.webp)
 
